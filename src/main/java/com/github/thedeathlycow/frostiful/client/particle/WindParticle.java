@@ -2,8 +2,6 @@ package com.github.thedeathlycow.frostiful.client.particle;
 
 import com.github.thedeathlycow.frostiful.particle.WindParticleEffect;
 import com.mojang.blaze3d.vertex.VertexConsumer;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.minecraft.Util;
 import net.minecraft.client.Camera;
 import net.minecraft.client.multiplayer.ClientLevel;
@@ -16,7 +14,7 @@ import org.joml.Vector3f;
 
 import java.util.function.Consumer;
 
-@Environment(EnvType.CLIENT)
+
 public class WindParticle extends TextureSheetParticle {
 
     private static final Vector3f FROM = Util.make(new Vector3f(0.5F, 0.5F, 0.5F), Vector3f::normalize);
@@ -100,7 +98,7 @@ public class WindParticle extends TextureSheetParticle {
         return ParticleRenderType.PARTICLE_SHEET_OPAQUE;
     }
 
-    @Environment(EnvType.CLIENT)
+
     public static class Factory implements ParticleProvider<WindParticleEffect> {
 
         private final SpriteSet spriteProvider;

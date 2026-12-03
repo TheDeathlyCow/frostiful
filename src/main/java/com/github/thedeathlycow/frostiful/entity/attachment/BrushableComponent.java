@@ -1,8 +1,8 @@
 package com.github.thedeathlycow.frostiful.entity.attachment;
 
 import com.github.thedeathlycow.frostiful.Frostiful;
-import com.github.thedeathlycow.frostiful.registry.FrostifulEntityAttachments;
 import com.github.thedeathlycow.frostiful.registry.FLootTables;
+import com.github.thedeathlycow.frostiful.registry.FrostifulEntityAttachments;
 import com.github.thedeathlycow.frostiful.registry.tag.FEntityTypeTags;
 import com.github.thedeathlycow.frostiful.util.FLootHelper;
 import net.fabricmc.fabric.api.tag.convention.v2.ConventionalItemTags;

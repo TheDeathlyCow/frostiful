@@ -7,8 +7,8 @@ import net.minecraft.network.codec.ByteBufCodecs;
 import net.minecraft.network.codec.StreamCodec;
 
 public record FrostResistanceComponent(
-    double frostResistanceMultiplier,
-    double environmentFrostResistanceMultiplier
+        double frostResistanceMultiplier,
+        double environmentFrostResistanceMultiplier
 ) {
     public static final Codec<FrostResistanceComponent> CODEC = RecordCodecBuilder.create(
             instance -> instance.group(

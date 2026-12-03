@@ -5,13 +5,11 @@ import com.github.thedeathlycow.frostiful.client.model.BiterEntityModel;
 import com.github.thedeathlycow.frostiful.client.model.FrostWandItemModel;
 import com.github.thedeathlycow.frostiful.client.model.FrostologerEntityModel;
 import com.github.thedeathlycow.frostiful.client.model.IceSkateModel;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.minecraft.client.model.IllagerModel;
 import net.minecraft.client.model.geom.ModelLayerLocation;
 
-@Environment(EnvType.CLIENT)
+
 public class FEntityModelLayers {
     public static final ModelLayerLocation FROST_WAND = new ModelLayerLocation(Frostiful.id("frost_wand"), "main");
     public static final ModelLayerLocation FROSTOLOGER = new ModelLayerLocation(Frostiful.id("frostologer"), "main");

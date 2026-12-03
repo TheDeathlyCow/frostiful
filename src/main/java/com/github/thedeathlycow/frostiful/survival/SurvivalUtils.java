@@ -3,8 +3,6 @@ package com.github.thedeathlycow.frostiful.survival;
 import com.github.thedeathlycow.frostiful.Frostiful;
 import com.github.thedeathlycow.frostiful.config.FrostifulConfig;
 import com.github.thedeathlycow.thermoo.api.ThermooTags;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.minecraft.world.entity.LivingEntity;
 
 public class SurvivalUtils {
@@ -18,7 +16,7 @@ public class SurvivalUtils {
         return entity.thermoo$getTemperatureScale() < config.freezingConfig.getShiverBelow();
     }
 
-    @Environment(EnvType.CLIENT)
+
     public static boolean isShiveringRender(LivingEntity entity) {
         if (entity.getType().is(ThermooTags.BENEFITS_FROM_COLD_ENTITY_TYPE)) {
             return false;

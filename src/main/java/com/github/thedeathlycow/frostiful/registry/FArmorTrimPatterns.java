@@ -34,6 +34,7 @@ public class FArmorTrimPatterns {
         );
         registry.register(key, armorTrimPattern);
     }
+
     private static ResourceKey<TrimPattern> of(String id) {
         return ResourceKey.create(Registries.TRIM_PATTERN, Frostiful.id(id));
     }

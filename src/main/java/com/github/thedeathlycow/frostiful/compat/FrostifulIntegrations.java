@@ -4,7 +4,8 @@ import dev.yumi.mc.core.api.YumiMods;
 
 public class FrostifulIntegrations {
 
-    private FrostifulIntegrations() {}
+    private FrostifulIntegrations() {
+    }
 
     public static final String COLORFUL_HEARTS_ID = "colorfulhearts";
 

@@ -16,7 +16,9 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(Entity.class)
 public abstract class EntitySoundMixin {
 
-    @Shadow @Final protected RandomSource random;
+    @Shadow
+    @Final
+    protected RandomSource random;
 
     @Inject(
             method = "walkingStepSound",

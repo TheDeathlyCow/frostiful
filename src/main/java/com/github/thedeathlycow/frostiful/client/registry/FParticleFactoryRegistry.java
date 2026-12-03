@@ -4,13 +4,11 @@ import com.github.thedeathlycow.frostiful.Frostiful;
 import com.github.thedeathlycow.frostiful.client.particle.HeatDrainParticle;
 import com.github.thedeathlycow.frostiful.client.particle.WindParticle;
 import com.github.thedeathlycow.frostiful.registry.FParticleTypes;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.client.particle.v1.ParticleFactoryRegistry;
 import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.core.particles.ParticleType;
 
-@Environment(EnvType.CLIENT)
+
 public class FParticleFactoryRegistry {
 
     public static void initialize() {

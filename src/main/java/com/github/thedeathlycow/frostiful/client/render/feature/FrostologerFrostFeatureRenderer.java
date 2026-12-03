@@ -3,14 +3,12 @@ package com.github.thedeathlycow.frostiful.client.render.feature;
 import com.github.thedeathlycow.frostiful.client.model.FrostologerEntityModel;
 import com.github.thedeathlycow.frostiful.entity.frostologer.FrostologerEntity;
 import com.mojang.blaze3d.vertex.PoseStack;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.entity.RenderLayerParent;
 import net.minecraft.client.renderer.entity.layers.RenderLayer;
 import net.minecraft.resources.ResourceLocation;
 
-@Environment(EnvType.CLIENT)
+
 public class FrostologerFrostFeatureRenderer extends RenderLayer<FrostologerEntity, FrostologerEntityModel<FrostologerEntity>> {
 
     public FrostologerFrostFeatureRenderer(

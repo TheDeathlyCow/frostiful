@@ -18,7 +18,8 @@ import java.util.function.Consumer;
 @Mixin(FallingBlockEntity.class)
 public abstract class FallingIcicleMixin {
 
-    @Shadow private BlockState blockState;
+    @Shadow
+    private BlockState blockState;
 
     @ModifyArg(
             method = "causeFallDamage",

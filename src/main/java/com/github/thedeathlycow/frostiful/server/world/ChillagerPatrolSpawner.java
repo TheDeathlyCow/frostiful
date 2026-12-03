@@ -18,9 +18,9 @@ public class ChillagerPatrolSpawner {
      * that it spawns a {@link com.github.thedeathlycow.frostiful.entity.ChillagerEntity} instead of a
      * {@link net.minecraft.world.entity.monster.Pillager}. Called via mixin as method is private.
      *
-     * @param world world to spawn chillager in
-     * @param pos position to spawn chillager at
-     * @param random random instance
+     * @param world   world to spawn chillager in
+     * @param pos     position to spawn chillager at
+     * @param random  random instance
      * @param captain whether the chillager should be a captain
      * @return Returns true if the chillager was spawned
      */

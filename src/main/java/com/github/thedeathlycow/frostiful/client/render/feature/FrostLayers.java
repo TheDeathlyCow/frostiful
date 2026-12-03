@@ -2,14 +2,12 @@ package com.github.thedeathlycow.frostiful.client.render.feature;
 
 import com.github.thedeathlycow.frostiful.Frostiful;
 import com.github.thedeathlycow.frostiful.entity.frostologer.FrostologerEntity;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.minecraft.resources.ResourceLocation;
 
 import java.util.Comparator;
 import java.util.stream.Stream;
 
-@Environment(EnvType.CLIENT)
+
 public enum FrostLayers {
 
     NONE(0.0f, null),

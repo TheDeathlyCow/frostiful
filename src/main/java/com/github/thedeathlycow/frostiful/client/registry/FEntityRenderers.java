@@ -5,14 +5,12 @@ import com.github.thedeathlycow.frostiful.client.model.IceSkateModel;
 import com.github.thedeathlycow.frostiful.client.render.entity.*;
 import com.github.thedeathlycow.frostiful.client.render.feature.IceSkateFeatureRenderer;
 import com.github.thedeathlycow.frostiful.registry.FEntityTypes;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.LivingEntityFeatureRendererRegistrationCallback;
 import net.minecraft.client.renderer.entity.*;
 import net.minecraft.client.renderer.entity.player.PlayerRenderer;
 
-@Environment(EnvType.CLIENT)
+
 public class FEntityRenderers {
 
     public static void initialize() {

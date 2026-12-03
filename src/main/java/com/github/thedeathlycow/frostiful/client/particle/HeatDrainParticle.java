@@ -1,8 +1,6 @@
 package com.github.thedeathlycow.frostiful.client.particle;
 
 import com.github.thedeathlycow.frostiful.particle.HeatDrainParticleEffect;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.particle.*;
 import net.minecraft.world.phys.Vec3;
@@ -10,7 +8,7 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.concurrent.ThreadLocalRandom;
 
-@Environment(EnvType.CLIENT)
+
 public class HeatDrainParticle extends RisingParticle {
 
     protected HeatDrainParticle(ClientLevel clientWorld, double x, double y, double z, double vx, double vy, double vz, Vec3 destination) {
@@ -44,7 +42,7 @@ public class HeatDrainParticle extends RisingParticle {
         return ParticleRenderType.PARTICLE_SHEET_OPAQUE;
     }
 
-    @Environment(EnvType.CLIENT)
+
     public static class Factory implements ParticleProvider<HeatDrainParticleEffect> {
 
         private final SpriteSet spriteProvider;

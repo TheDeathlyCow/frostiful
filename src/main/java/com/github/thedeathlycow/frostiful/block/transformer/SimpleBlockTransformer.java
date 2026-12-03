@@ -12,7 +12,7 @@ import java.util.Optional;
 
 public record SimpleBlockTransformer(
         BlockStateProvider state
-) implements BlockTransformer{
+) implements BlockTransformer {
     public static final MapCodec<SimpleBlockTransformer> CODEC = RecordCodecBuilder.mapCodec(
             instance -> instance.group(
                     BlockStateProvider.CODEC

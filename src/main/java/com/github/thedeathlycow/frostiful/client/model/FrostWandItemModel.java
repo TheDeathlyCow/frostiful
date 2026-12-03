@@ -3,8 +3,6 @@ package com.github.thedeathlycow.frostiful.client.model;
 import com.github.thedeathlycow.frostiful.Frostiful;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.minecraft.client.model.Model;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
@@ -15,7 +13,7 @@ import net.minecraft.resources.ResourceLocation;
 /**
  * Made with Block Bench
  */
-@Environment(EnvType.CLIENT)
+
 public class FrostWandItemModel extends Model {
     public static final ResourceLocation TEXTURE = Frostiful.id("textures/entity/frost_wand.png");
 

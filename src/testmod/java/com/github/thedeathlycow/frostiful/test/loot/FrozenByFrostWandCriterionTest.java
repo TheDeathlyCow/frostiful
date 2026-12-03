@@ -2,7 +2,6 @@ package com.github.thedeathlycow.frostiful.test.loot;
 
 import com.github.thedeathlycow.frostiful.entity.advancement.FrozenByFrostWandCriterion;
 import com.github.thedeathlycow.frostiful.test.FrostifulGameTest;
-import net.fabricmc.fabric.api.gametest.v1.FabricGameTest;
 import net.minecraft.advancements.critereon.ContextAwarePredicate;
 import net.minecraft.advancements.critereon.EntityPredicate;
 import net.minecraft.advancements.critereon.MinMaxBounds;

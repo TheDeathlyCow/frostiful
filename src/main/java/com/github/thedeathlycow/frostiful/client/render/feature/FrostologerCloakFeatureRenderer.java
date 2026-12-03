@@ -7,8 +7,6 @@ import com.github.thedeathlycow.frostiful.registry.FItems;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import com.mojang.math.Axis;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.entity.RenderLayerParent;
@@ -18,7 +16,7 @@ import net.minecraft.util.Mth;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.ItemStack;
 
-@Environment(EnvType.CLIENT)
+
 public class FrostologerCloakFeatureRenderer extends RenderLayer<FrostologerEntity, FrostologerEntityModel<FrostologerEntity>> {
     public FrostologerCloakFeatureRenderer(
             RenderLayerParent<FrostologerEntity, FrostologerEntityModel<FrostologerEntity>> featureRendererContext

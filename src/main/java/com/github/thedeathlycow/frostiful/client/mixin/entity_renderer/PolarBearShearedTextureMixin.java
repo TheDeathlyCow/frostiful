@@ -5,15 +5,13 @@ import com.github.thedeathlycow.frostiful.client.BrushableTextures;
 import com.github.thedeathlycow.frostiful.registry.FrostifulEntityAttachments;
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.minecraft.client.renderer.entity.PolarBearRenderer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.animal.PolarBear;
 import org.spongepowered.asm.mixin.Mixin;
 
 @Mixin(PolarBearRenderer.class)
-@Environment(EnvType.CLIENT)
+
 public class PolarBearShearedTextureMixin {
     @WrapMethod(
             method = "getTextureLocation(Lnet/minecraft/world/entity/animal/PolarBear;)Lnet/minecraft/resources/ResourceLocation;"

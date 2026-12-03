@@ -18,7 +18,8 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin(Entity.class)
 public abstract class EntityPowderSnowRedirect {
 
-    @Shadow public abstract int getTicksFrozen();
+    @Shadow
+    public abstract int getTicksFrozen();
 
     @Inject(
             method = "setTicksFrozen",

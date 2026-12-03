@@ -1,13 +1,11 @@
 package com.github.thedeathlycow.frostiful;
 
-import net.fabricmc.api.DedicatedServerModInitializer;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
+import dev.yumi.mc.core.api.ModContainer;
+import dev.yumi.mc.core.api.entrypoint.server.DedicatedServerModInitializer;
 
-@Environment(EnvType.SERVER)
 public class FrostifulServer implements DedicatedServerModInitializer {
     @Override
-    public void onInitializeServer() {
+    public void onInitializeDedicatedServer(ModContainer mod) {
         Frostiful.LOGGER.info("Download MuseSwipr on Steam!");
     }
 }

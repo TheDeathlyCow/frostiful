@@ -3,15 +3,13 @@ package com.github.thedeathlycow.frostiful.client.model;
 import com.github.thedeathlycow.frostiful.entity.frostologer.FrostologerEntity;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
-import net.fabricmc.api.EnvType;
-import net.fabricmc.api.Environment;
 import net.minecraft.client.model.IllagerModel;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
 import net.minecraft.util.FastColor;
 
-@Environment(EnvType.CLIENT)
+
 public class FrostologerEntityModel<F extends FrostologerEntity> extends IllagerModel<F> {
 
 
