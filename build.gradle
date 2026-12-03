@@ -173,7 +173,7 @@ dependencies {
     // i hate neoforge
 //    interfaceInjectionData "com.github.thedeathlycow:thermoo:v${project.thermoo_version}"
 
-    implementation("io.wispforest:accessories-neoforge:${project.accessories_version}")
+    compileOnly("io.wispforest:accessories-neoforge:${project.accessories_version}")
     compileOnly("maven.modrinth:colorful-hearts:${project.colorful_hearts_version}")
 
     // fabric-style registries and init
