@@ -1,6 +1,7 @@
 {
-    "parent": "minecraft:block/cube_all",
+    "parent": "minecraft:block/cube_column",
     "textures": {
-        "all": "frostiful:block/packed_snow"
+        "end": "frostiful:block/packed_snow_top",
+        "side": "frostiful:block/packed_snow_side"
     }
 }
