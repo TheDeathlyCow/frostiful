@@ -26,4 +26,4 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: Build and run game tests
-        run: ./gradlew runGameTestServer
+        run: ./gradlew runGameTest
