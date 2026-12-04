@@ -50,7 +50,7 @@ public class FoodIntegration {
 
     private static void applyWarmthFromFood(LivingEntity user) {
         int duration = Frostiful.getConfig().freezingConfig.getWarmFoodWarmthTime();
-        user.addEffect(new MobEffectInstance(FStatusEffects.WARMTH, duration));
+        user.addEffect(new MobEffectInstance(FStatusEffects.WARMHEARTED, duration));
     }
 
     private static void addTooltipBeforeAdvanced(ItemStack stack, List<Component> tooltip) {

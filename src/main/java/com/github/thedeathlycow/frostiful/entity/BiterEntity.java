@@ -82,7 +82,7 @@ public class BiterEntity extends Monster {
 
             livingTarget.addEffect(
                     new MobEffectInstance(
-                            FStatusEffects.FROST_BITE,
+                            FStatusEffects.FROSTBITE,
                             20 * 15,
                             this.random.nextInt(maxAmplifier)
                     ),
