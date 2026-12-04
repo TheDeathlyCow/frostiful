@@ -3,6 +3,7 @@ on: [workflow_dispatch] # Manual trigger
 
 jobs:
   curseforge:
+    needs: build
     runs-on: ubuntu-22.04
     steps:
       - name: checkout repository
@@ -23,11 +24,12 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: publish
-        run: ./gradlew build publishCurseforge
+        run: ./gradlew publishCurseforge
         env:
           CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
   modrinth:
-    runs-on: ubuntu-22.04
+    needs: build
+    runs-on: ubuntu-latest
     steps:
       - name: checkout repository
         uses: actions/checkout@v4
@@ -47,6 +49,6 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: publish
-        run: ./gradlew build publishModrinth
+        run: ./gradlew publishModrinth
         env:
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
