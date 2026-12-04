@@ -93,14 +93,14 @@ public class CampfireUseEventListener implements UseBlockCallback {
                 LivingEntity.class,
                 AABB.ofSize(Vec3.atCenterOf(pos), boxLength, boxLength, boxLength),
                 (entity) -> {
-                    MobEffectInstance instance = entity.getEffect(FStatusEffects.WARMTH);
+                    MobEffectInstance instance = entity.getEffect(FStatusEffects.WARMHEARTED);
                     return !entity.isSpectator() && (instance == null || (instance.getAmplifier() == 0 && instance.getDuration() < duration));
                 }
         );
 
         // apply warmth effect to all nearby entities
         for (LivingEntity entity : nearbyEntities) {
-            MobEffectInstance instance = new MobEffectInstance(FStatusEffects.WARMTH, duration, 0, true, true);
+            MobEffectInstance instance = new MobEffectInstance(FStatusEffects.WARMHEARTED, duration, 0, true, true);
             entity.addEffect(instance);
         }
 

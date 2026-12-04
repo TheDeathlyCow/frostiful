@@ -259,8 +259,8 @@
   "subtitles.block.frostiful.brittle_ice.crack": "Ice cracks",
   "subtitles.item.frostiful.entity.generic.break_binding_curse": "Curse of Binding breaks",
   
-  "effect.frostiful.frost_bite": "Frost Bite",
-  "effect.frostiful.warmth": "Warmth",
+  "effect.frostiful.frostbite": "Frostbite",
+  "effect.frostiful.warmhearted": "Warmhearted",
 
   
   "enchantment.frostiful.enervation": "Enervation",
