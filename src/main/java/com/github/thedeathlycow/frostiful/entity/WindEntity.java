@@ -42,7 +42,7 @@ public class WindEntity extends Entity {
         super(type, world);
         this.setNoGravity(true);
         this.setLifeTicks(LIFE_TICKS_PROVIDER.sample(this.random));
-        this.moveTickOffset = world.random.nextIntBetweenInclusive(1, 10) - 1;
+        this.moveTickOffset = this.random.nextIntBetweenInclusive(1, 10) - 1;
     }
 
     @Override
