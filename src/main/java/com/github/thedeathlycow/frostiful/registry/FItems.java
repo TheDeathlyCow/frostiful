@@ -211,7 +211,7 @@ public final class FItems {
             "frostologer_spawn_egg",
             settings -> new SpawnEggItem(
                     FEntityTypes.FROSTOLOGER,
-                    0x473882, 0xBEB2EB,
+                    -1, -1,
                     settings
             )
     );
@@ -219,7 +219,7 @@ public final class FItems {
             "chillager_spawn_egg",
             settings -> new SpawnEggItem(
                     FEntityTypes.CHILLAGER,
-                    0x3432A8, 0xA2CCFC,
+                    -1, -1,
                     settings
             )
     );
@@ -228,8 +228,7 @@ public final class FItems {
             "biter_spawn_egg",
             settings -> new SpawnEggItem(
                     FEntityTypes.BITER,
-                    0xEBFEFF,
-                    0x2E64C3,
+                    -1, -1,
                     settings
             )
     );
