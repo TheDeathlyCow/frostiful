@@ -46,7 +46,7 @@ public class FEntityTypes {
             "glacial_arrow",
             EntityType.Builder.<GlacialArrowEntity>of(
                             GlacialArrowEntity::new,
-                            MobCategory.CREATURE
+                            MobCategory.MISC
                     )
                     .sized(0.5f, 0.5f)
     );
@@ -88,7 +88,7 @@ public class FEntityTypes {
             "freezing_wind",
             EntityType.Builder.of(
                             FreezingWindEntity::new,
-                            MobCategory.AMBIENT
+                            MobCategory.MISC
                     )
                     .sized(2.0f, 2.0f)
                     .clientTrackingRange(8)
