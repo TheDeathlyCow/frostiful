@@ -34,7 +34,7 @@ public class LivingEntityComponents {
     public static final class SyncHandler implements AttachmentSyncHandler<LivingEntityComponents> {
         @Override
         public void write(RegistryFriendlyByteBuf buf, LivingEntityComponents attachment, boolean initialSync) {
-            buf.writeLong(attachment.getSkateFlags());
+            buf.writeByte(attachment.getSkateFlags());
         }
 
         @Override
